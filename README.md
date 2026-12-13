@@ -73,12 +73,12 @@
 
 ---
 
+
 ## 📈 Contribution Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Vijayperecharla&theme=tokyo-night)
+![Contribution Graph](https://gitshine.com/graph?username=Vijayperecharla&theme=tokyo-night)
 
 ---
-
 ## 🚀 Featured Repositories
 
 ### 1. Smart City 360 Assistant
