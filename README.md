@@ -97,15 +97,7 @@ Hands-on practice with frontend development and full-stack training tasks.
 
 [View Repository](https://github.com/Vijayperecharla/HCL-DotNet-FullStack-Training)
 
-### 3. JavaScript Fundamentals
 
-Student Information Management Application demonstrating JavaScript fundamentals.
-
-**Technologies:** HTML, JavaScript
-
-[View Repository](https://github.com/Vijayperecharla/JavaScript-Fundamentals)
-
----
 
 ## 📜 Certifications
 
